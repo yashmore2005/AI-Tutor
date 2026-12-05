@@ -83,8 +83,8 @@ FastAPI Backend (app/)
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/Roshnik26/AI.TUTOR.R
-cd Ai-Tutor
+git clone https://github.com/yashmore2005/AI-Tutor.git
+cd AI-Tutor
 
 # 2. Create a virtual environment
 python -m venv .venv
@@ -129,8 +129,11 @@ Open your browser at `http://localhost:8000`
 
 ##  Author
 
-**Roshnik** (GitHub: [@Roshnik26](https://github.com/Roshnik26))
-- Deployed live on Hugging Face Spaces / Render
+## Author & Maintainer
+
+**Yash More** (GitHub: [@yashmore2005](https://github.com/yashmore2005))
+
+Responsible for maintaining and customizing this project.
 
 ---
 
