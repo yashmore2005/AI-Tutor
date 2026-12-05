@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+logs/
+volumes/
+tutor_progress.db
+.DS_Store
+milvus_demo.db/
